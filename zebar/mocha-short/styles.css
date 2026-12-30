@@ -1,0 +1,121 @@
+@import "https://www.nerdfonts.com/assets/css/webfont.css";
+
+:root {
+  --text-size: 10px;
+  --icon-size: 10px;
+
+  /* Catppuccin Mocha */
+  --text-color: #cdd6f4; /* text */
+  --icon-color: #cdd6f4; /* text */
+
+  --bar-background-color: #1e1e2e; /* base */
+  --workspace-inactive-background-color: #313244; /* surface0 */
+  --workspace-displayed-background-color: #45475a; /* surface1 */
+  --workspace-background-color: #cba6f7; /* mauve */
+  --workspace-active-text-color: #11111b; /* crust */
+  --mode-background-color: #f38ba8; /* red */
+  --mode-text-color: #11111b; /* crust */
+}
+
+body {
+  font-family: sans-serif;
+  font-size: var(--text-size);
+  color: var(--text-color);
+  overflow: hidden;
+}
+
+i {
+  margin-right: 7px;
+  font-size: var(--icon-size);
+  color: var(--icon-color);
+}
+
+div,
+span,
+p {
+  cursor: default;
+  user-select: none;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+#root {
+  border-bottom: 0;
+  background: var(--bar-background-color);
+}
+
+.app {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  height: 100%;
+}
+
+.left,
+.right {
+  display: flex;
+  align-items: center;
+}
+
+.center {
+  justify-self: center;
+  white-space: nowrap;
+}
+
+.right {
+  justify-self: end;
+}
+
+.left,
+.workspaces {
+  height: 100%;
+}
+
+.workspaces {
+  display: flex;
+  align-items: stretch;
+}
+
+.workspace {
+  background: var(--workspace-inactive-background-color);
+  margin: 0;
+  padding: 0 8px;
+  color: var(--text-color);
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+
+  &.displayed {
+    background: var(--workspace-displayed-background-color);
+  }
+
+  &.focused,
+  &:hover {
+    background: var(--workspace-background-color);
+    color: var(--workspace-active-text-color);
+  }
+}
+
+.binding-mode,
+.paused-button {
+  background: var(--mode-background-color);
+  color: var(--mode-text-color);
+  border-radius: 0;
+  line-height: 1;
+  margin-right: 4px;
+  padding: 4px 8px;
+  border: 0;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.battery {
+  display: flex;
+  align-items: center;
+  padding: 0 8px;
+  white-space: nowrap;
+}

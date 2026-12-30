@@ -2,7 +2,7 @@
 
 My Windows tiling setup in Catppuccin Mocha colors.
 
-![Bar preview](zebar/mocha-short/resources/preview.png)
+![Mockup of the bar with active and inactive window borders](zebar/mocha-short/resources/preview.png)
 
 - `glazewm/config.yaml`: [GlazeWM](https://github.com/glzr-io/glazewm) config
 - `zebar/mocha-short/`: [Zebar](https://github.com/glzr-io/zebar) top bar with workspaces, date and battery

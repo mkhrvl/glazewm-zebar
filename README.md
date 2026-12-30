@@ -12,8 +12,12 @@ My Windows tiling setup in Catppuccin Mocha colors.
 
 1. Install GlazeWM and Zebar.
 2. Back up any existing `%USERPROFILE%\.glzr` folder, then move it out of the way.
-3. Clone this repo there: `git clone <repo-url> "%USERPROFILE%\.glzr"`
+3. Clone this repo there: `git clone https://github.com/mkhrvl/glazewm-zebar.git "%USERPROFILE%\.glzr"`
 4. Start GlazeWM, which launches Zebar.
+
+## Credits
+
+The `mocha-short` bar is based on [Minbar](https://github.com/fathulfahmy/minbar) by Fathul Fahmy, which builds on Zebar's `glzr-io.starter` widget.
 
 ## License
 
